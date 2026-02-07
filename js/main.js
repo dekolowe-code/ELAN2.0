@@ -1,31 +1,17 @@
-// Mobile Menu
+// Bottom Navigation and Navigation
 document.addEventListener('DOMContentLoaded', function() {
-  const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
-  const mobileMenu = document.querySelector('.mobile-menu');
-  const mobileMenuClose = document.querySelector('.mobile-menu-close');
-  const mobileMenuOverlay = document.querySelector('.mobile-menu-overlay');
-
-  if (mobileMenuBtn) {
-    mobileMenuBtn.addEventListener('click', function() {
-      mobileMenu.classList.add('open');
-      mobileMenuOverlay.classList.add('open');
-      document.body.style.overflow = 'hidden';
-    });
-  }
-
-  if (mobileMenuClose) {
-    mobileMenuClose.addEventListener('click', closeMobileMenu);
-  }
-
-  if (mobileMenuOverlay) {
-    mobileMenuOverlay.addEventListener('click', closeMobileMenu);
-  }
-
-  function closeMobileMenu() {
-    mobileMenu.classList.remove('open');
-    mobileMenuOverlay.classList.remove('open');
-    document.body.style.overflow = '';
-  }
+  // Update active bottom nav item based on current page
+  const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+  const bottomNavItems = document.querySelectorAll('.bottom-nav-item');
+  
+  bottomNavItems.forEach(item => {
+    const href = item.getAttribute('href');
+    if (href && href.includes(currentPage)) {
+      item.classList.add('active');
+    } else {
+      item.classList.remove('active');
+    }
+  });
 
   // Navbar scroll effect
   const navbar = document.querySelector('.navbar');
