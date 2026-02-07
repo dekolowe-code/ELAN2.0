@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - ELAN School</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+        </div>
+        <span class="logo-text">ELAN</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="programmes.html">Programmes</a>
+        <a href="activites.html">Activités</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+
+      <div class="nav-cta">
+        <a href="https://moodle.org" target="_blank" class="moodle-link">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          Moodle
+        </a>
+        <a href="contact.html" class="btn-primary">
+          Nous Contacter
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </a>
+      </div>
+
+      <button class="mobile-menu-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <button class="mobile-menu-close">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+    </button>
+    <div class="mobile-menu-links">
+      <a href="index.html">Accueil</a>
+      <a href="programmes.html">Programmes</a>
+      <a href="activites.html">Activités</a>
+      <a href="contact.html" class="active">Contact</a>
+      <hr style="border: none; border-top: 1px solid #eee; margin: 1rem 0;">
+      <a href="https://moodle.org" target="_blank">Accès Moodle</a>
+      <a href="contact.html" class="btn-primary" style="margin-top: 1rem;">Nous Contacter</a>
+    </div>
+  </div>
+  <div class="mobile-menu-overlay"></div>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="section-container">
+      <span class="page-header-badge">Contactez-nous</span>
+      <h1>Entrez en Contact</h1>
+      <p>Nous sommes là pour répondre à toutes vos questions. N'hésitez pas à nous contacter pour plus d'informations sur nos programmes.</p>
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="section-container">
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info reveal">
+          <h2>Informations de Contact</h2>
+          <p>Notre équipe est disponible pour vous aider du lundi au vendredi, de 7h00 à 16h00. Vous pouvez nous contacter par téléphone, email ou en nous rendant visite.</p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Adresse</div>
+                <div class="contact-item-value">123 Rue de l'Éducation, Port-au-Prince, Haïti</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Téléphone</div>
+                <div class="contact-item-value">+509 1234-5678</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Email</div>
+                <div class="contact-item-value">info@elan.edu.ht</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Horaires</div>
+                <div class="contact-item-value">Lun-Ven: 7h00 - 16h00</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Moodle Card -->
+          <div class="moodle-card">
+            <div class="moodle-card-header">
+              <div class="moodle-card-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+              </div>
+              <div>
+                <h3>Espace Élèves & Parents</h3>
+                <p>Accédez à la plateforme Moodle</p>
+              </div>
+            </div>
+            <a href="https://moodle.org" target="_blank" class="btn-primary" style="width: 100%; justify-content: center;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              Accéder à Moodle
+            </a>
+          </div>
+
+          <!-- Social Media -->
+          <div style="margin-top: 2rem;">
+            <h3 style="color: #002a5c; margin-bottom: 1rem;">Suivez-nous</h3>
+            <div style="display: flex; gap: 0.75rem;">
+              <a href="#" style="width: 48px; height: 48px; background: #f9a31a; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; transition: all 0.3s ease;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+              </a>
+              <a href="#" style="width: 48px; height: 48px; background: #f9a31a; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; transition: all 0.3s ease;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </a>
+              <a href="#" style="width: 48px; height: 48px; background: #f9a31a; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; transition: all 0.3s ease;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrapper reveal">
+          <h3>Envoyez-nous un Message</h3>
+          <p>Remplissez le formulaire ci-dessous et nous vous répondrons dans les plus brefs délais.</p>
+
+          <form class="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Nom complet *</label>
+                <input type="text" id="name" name="name" placeholder="Votre nom" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Téléphone</label>
+                <input type="tel" id="phone" name="phone" placeholder="+509 xxxx-xxxx">
+              </div>
+              <div class="form-group">
+                <label for="subject">Sujet *</label>
+                <select id="subject" name="subject" required>
+                  <option value="">Sélectionnez un sujet</option>
+                  <option value="admission">Admission</option>
+                  <option value="information">Demande d'information</option>
+                  <option value="visite">Planifier une visite</option>
+                  <option value="autre">Autre</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; padding: 1rem;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              Envoyer le Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="section" style="background: #f5f5f5;">
+    <div class="section-container">
+      <div class="section-header" style="margin-bottom: 3rem;">
+        <h2 class="section-title">Notre Localisation</h2>
+        <p class="section-description">Nous sommes situés au cœur de Port-au-Prince, facilement accessibles.</p>
+      </div>
+
+      <div style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);">
+        <div style="aspect-ratio: 21/9; background: linear-gradient(135deg, rgba(249, 163, 26, 0.1), rgba(0, 42, 92, 0.1)); display: flex; align-items: center; justify-content: center;">
+          <div style="text-align: center; padding: 2rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#f9a31a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin: 0 auto 1rem;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <p style="color: #002a5c; font-weight: 700; font-size: 1.25rem; margin-bottom: 0.5rem;">ELAN School</p>
+            <p style="color: #666; margin-bottom: 1rem;">123 Rue de l'Éducation, Port-au-Prince</p>
+            <a href="https://maps.google.com" target="_blank" style="display: inline-flex; align-items: center; gap: 0.5rem; color: #f9a31a; font-weight: 600;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              Voir sur Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section">
+    <div class="section-container">
+      <div class="section-header" style="margin-bottom: 3rem;">
+        <span class="section-label">FAQ</span>
+        <h2 class="section-title">Questions Fréquentes</h2>
+      </div>
+
+      <div style="max-width: 800px; margin: 0 auto;">
+        <div class="faq-item" style="background: #f5f5f5; border-radius: 16px; margin-bottom: 1rem; overflow: hidden;">
+          <button class="faq-question" style="width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; background: none; border: none; cursor: pointer; text-align: left; font-weight: 600; color: #002a5c;">
+            Quels sont les documents requis pour l'inscription ?
+            <span style="width: 32px; height: 32px; background: #f9a31a; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+          </button>
+          <div class="faq-answer" style="padding: 0 1.25rem 1.25rem; color: #666; display: none;">
+            Pour inscrire votre enfant, vous aurez besoin de : acte de naissance, certificat de scolarité précédent, carte de vaccination à jour, 4 photos d'identité, et une copie du carnet de notes de l'année précédente.
+          </div>
+        </div>
+
+        <div class="faq-item" style="background: #f5f5f5; border-radius: 16px; margin-bottom: 1rem; overflow: hidden;">
+          <button class="faq-question" style="width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; background: none; border: none; cursor: pointer; text-align: left; font-weight: 600; color: #002a5c;">
+            Quels sont les frais de scolarité ?
+            <span style="width: 32px; height: 32px; background: #f9a31a; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+          </button>
+          <div class="faq-answer" style="padding: 0 1.25rem 1.25rem; color: #666; display: none;">
+            Les frais de scolarité varient selon le niveau. Contactez-nous directement ou visitez notre bureau des admissions pour obtenir la grille tarifaire détaillée et connaître les options de paiement disponibles.
+          </div>
+        </div>
+
+        <div class="faq-item" style="background: #f5f5f5; border-radius: 16px; margin-bottom: 1rem; overflow: hidden;">
+          <button class="faq-question" style="width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; background: none; border: none; cursor: pointer; text-align: left; font-weight: 600; color: #002a5c;">
+            Proposez-vous des bourses d'études ?
+            <span style="width: 32px; height: 32px; background: #f9a31a; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+          </button>
+          <div class="faq-answer" style="padding: 0 1.25rem 1.25rem; color: #666; display: none;">
+            Oui, ELAN propose un programme de bourses d'excellence pour les élèves méritants. Des bourses partielles et complètes sont attribuées sur la base des résultats académiques et du potentiel de l'élève.
+          </div>
+        </div>
+
+        <div class="faq-item" style="background: #f5f5f5; border-radius: 16px; margin-bottom: 1rem; overflow: hidden;">
+          <button class="faq-question" style="width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; background: none; border: none; cursor: pointer; text-align: left; font-weight: 600; color: #002a5c;">
+            Puis-je visiter l'école avant d'inscrire mon enfant ?
+            <span style="width: 32px; height: 32px; background: #f9a31a; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+          </button>
+          <div class="faq-answer" style="padding: 0 1.25rem 1.25rem; color: #666; display: none;">
+            Absolument ! Nous encourageons les familles à visiter notre campus. Vous pouvez planifier une visite guidée en nous contactant par téléphone ou en remplissant le formulaire de contact sur notre site.
+          </div>
+        </div>
+
+        <div class="faq-item" style="background: #f5f5f5; border-radius: 16px; margin-bottom: 1rem; overflow: hidden;">
+          <button class="faq-question" style="width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; background: none; border: none; cursor: pointer; text-align: left; font-weight: 600; color: #002a5c;">
+            Quelles sont les heures de classe ?
+            <span style="width: 32px; height: 32px; background: #f9a31a; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+          </button>
+          <div class="faq-answer" style="padding: 0 1.25rem 1.25rem; color: #666; display: none;">
+            Les cours se déroulent du lundi au vendredi, de 7h30 à 13h00 pour la crèche et la maternelle, et de 7h00 à 14h00 pour le primaire et le secondaire. Des activités parascolaires sont proposées l'après-midi.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="section-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="footer-logo-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+            </div>
+            <div>
+              <div class="footer-logo-text">ELAN</div>
+              <div class="footer-logo-subtext">École de Leadership et d'Avancement National</div>
+            </div>
+          </div>
+          <p>Nourrir les jeunes esprits et construire des avenirs brillants à travers l'apprentissage basé sur le jeu et des soins dévoués.</p>
+          <div class="footer-social">
+            <a href="#" title="Facebook"><span>F</span></a>
+            <a href="#" title="Twitter"><span>T</span></a>
+            <a href="#" title="Instagram"><span>I</span></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Liens Rapides</h4>
+          <ul>
+            <li><a href="index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>Accueil</a></li>
+            <li><a href="programmes.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>Programmes</a></li>
+            <li><a href="activites.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>Activités</a></li>
+            <li><a href="contact.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Nos Programmes</h4>
+          <ul>
+            <li><a href="programmes.html#creche"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>Crèche</a></li>
+            <li><a href="programmes.html#maternelle"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>Maternelle</a></li>
+            <li><a href="programmes.html#primaire"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>Primaire</a></li>
+            <li><a href="programmes.html#secondaire"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>Secondaire (NS1-NS4)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <ul>
+            <li>123 Rue de l'Éducation, Port-au-Prince, Haïti</li>
+            <li>+509 1234-5678</li>
+            <li>info@elan.edu.ht</li>
+          </ul>
+          <a href="https://moodle.org" target="_blank" class="footer-moodle">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            Accès Moodle
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2024 ELAN School. Tous droits réservés.</p>
+        <p>Conçu avec soin pour les petits apprenants haïtiens</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // FAQ Accordion
+    document.querySelectorAll('.faq-question').forEach(button => {
+      button.addEventListener('click', () => {
+        const answer = button.nextElementSibling;
+        const icon = button.querySelector('span');
+        
+        if (answer.style.display === 'block') {
+          answer.style.display = 'none';
+          icon.style.transform = 'rotate(0deg)';
+        } else {
+          // Close all other answers
+          document.querySelectorAll('.faq-answer').forEach(a => a.style.display = 'none');
+          document.querySelectorAll('.faq-question span').forEach(s => s.style.transform = 'rotate(0deg)');
+          
+          answer.style.display = 'block';
+          icon.style.transform = 'rotate(180deg)';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

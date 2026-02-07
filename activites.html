@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activités - ELAN School</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+        </div>
+        <span class="logo-text">ELAN</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="programmes.html">Programmes</a>
+        <a href="activites.html" class="active">Activités</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="nav-cta">
+        <a href="https://moodle.org" target="_blank" class="moodle-link">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          Moodle
+        </a>
+        <a href="contact.html" class="btn-primary">
+          Nous Contacter
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </a>
+      </div>
+
+      <button class="mobile-menu-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <button class="mobile-menu-close">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+    </button>
+    <div class="mobile-menu-links">
+      <a href="index.html">Accueil</a>
+      <a href="programmes.html">Programmes</a>
+      <a href="activites.html" class="active">Activités</a>
+      <a href="contact.html">Contact</a>
+      <hr style="border: none; border-top: 1px solid #eee; margin: 1rem 0;">
+      <a href="https://moodle.org" target="_blank">Accès Moodle</a>
+      <a href="contact.html" class="btn-primary" style="margin-top: 1rem;">Nous Contacter</a>
+    </div>
+  </div>
+  <div class="mobile-menu-overlay"></div>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="section-container">
+      <span class="page-header-badge">Vie Scolaire</span>
+      <h1>Nos Activités Extrascolaires</h1>
+      <p>Au-delà des cours, ELAN offre une multitude d'activités pour enrichir l'expérience de nos élèves et développer leurs talents dans tous les domaines.</p>
+    </div>
+  </header>
+
+  <!-- Activities Grid -->
+  <section class="activities-list">
+    <div class="section-container">
+      <div class="activities-grid" style="grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));">
+        <!-- Sports -->
+        <div class="activity-detail-card" data-activity="sports">
+          <div class="activity-detail-image">
+            <img src="images/activity-sports.jpg" alt="Sports">
+            <div class="activity-detail-overlay"></div>
+            <div class="activity-detail-header">
+              <div class="activity-detail-icon" style="background: #f9a31a;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg>
+              </div>
+              <h3>Sports & Athlétisme</h3>
+              <p>Football, basketball, athlétisme et plus</p>
+            </div>
+          </div>
+          <div class="activity-detail-content">
+            <p>Notre programme sportif encourage la santé physique, le travail d'équipe et l'esprit de compétition sain. Les élèves participent à des entraînements réguliers et des compétitions inter-écoles.</p>
+            <div class="activity-detail-link">
+              <span>En savoir plus</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Voyages -->
+        <div class="activity-detail-card" data-activity="voyages">
+          <div class="activity-detail-image">
+            <img src="images/activity-travel.jpg" alt="Voyages">
+            <div class="activity-detail-overlay"></div>
+            <div class="activity-detail-header">
+              <div class="activity-detail-icon" style="background: #002a5c;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"></path><path d="M2 12c0 5.523 4.477 10 10 10s10-4.477 10-10S17.523 2 12 2"></path><path d="M12 2a10 10 0 0 1 10 10"></path><path d="M12 12 2.5 8.5"></path><path d="M12 12v10"></path></svg>
+              </div>
+              <h3>Voyages & Excursions</h3>
+              <p>Sorties éducatives et découvertes</p>
+            </div>
+          </div>
+          <div class="activity-detail-content">
+            <p>Nous organisons régulièrement des sorties éducatives pour enrichir l'expérience d'apprentissage de nos élèves et leur faire découvrir les merveilles d'Haïti.</p>
+            <div class="activity-detail-link">
+              <span>En savoir plus</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bal -->
+        <div class="activity-detail-card" data-activity="bal">
+          <div class="activity-detail-image">
+            <img src="images/activity-prom.jpg" alt="Bal de Promo">
+            <div class="activity-detail-overlay"></div>
+            <div class="activity-detail-header">
+              <div class="activity-detail-icon" style="background: #f9a31a;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"></path><path d="M8.5 8.5v.01"></path><path d="M16 15.5v.01"></path><path d="M12 12v.01"></path><path d="M11 17v.01"></path><path d="M7 14v.01"></path></svg>
+              </div>
+              <h3>Bal de Promotion</h3>
+              <p>Cérémonie de fin d'année</p>
+            </div>
+          </div>
+          <div class="activity-detail-content">
+            <p>Le bal de promotion est l'événement culminant de l'année scolaire. Une soirée magique où les élèves célèbrent leurs réussites et créent des souvenirs inoubliables.</p>
+            <div class="activity-detail-link">
+              <span>En savoir plus</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Arts -->
+        <div class="activity-detail-card" data-activity="arts">
+          <div class="activity-detail-image">
+            <img src="images/activity-art.jpg" alt="Arts">
+            <div class="activity-detail-overlay"></div>
+            <div class="activity-detail-header">
+              <div class="activity-detail-icon" style="background: #002a5c;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5"></circle><circle cx="17.5" cy="10.5" r=".5"></circle><circle cx="8.5" cy="7.5" r=".5"></circle><circle cx="6.5" cy="12.5" r=".5"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.046a1.5 1.5 0 0 1 1.5-1.5h2.5c2.5 0 5-2.5 5-5 0-4.5-4.5-8-10-8Z"></path></svg>
+              </div>
+              <h3>Arts & Créativité</h3>
+              <p>Peinture, dessin, sculpture</p>
+            </div>
+          </div>
+          <div class="activity-detail-content">
+            <p>Nos programmes artistiques permettent aux élèves d'exprimer leur créativité et de développer leurs talents artistiques à travers diverses disciplines.</p>
+            <div class="activity-detail-link">
+              <span>En savoir plus</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Musique -->
+        <div class="activity-detail-card" data-activity="musique">
+          <div class="activity-detail-image">
+            <img src="images/activity-music.jpg" alt="Musique">
+            <div class="activity-detail-overlay"></div>
+            <div class="activity-detail-header">
+              <div class="activity-detail-icon" style="background: #f9a31a;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+              </div>
+              <h3>Musique & Chorale</h3>
+              <p>Chant, danse, instruments</p>
+            </div>
+          </div>
+          <div class="activity-detail-content">
+            <p>La musique est au cœur de notre culture haïtienne. Nos élèves apprennent à chanter, danser et jouer des instruments tout en célébrant notre patrimoine musical.</p>
+            <div class="activity-detail-link">
+              <span>En savoir plus</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clubs -->
+        <div class="activity-detail-card" data-activity="clubs">
+          <div class="activity-detail-image">
+            <img src="images/activity-clubs.jpg" alt="Clubs">
+            <div class="activity-detail-overlay"></div>
+            <div class="activity-detail-header">
+              <div class="activity-detail-icon" style="background: #002a5c;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <h3>Clubs & Associations</h3>
+              <p>Débats, sciences, environnement</p>
+            </div>
+          </div>
+          <div class="activity-detail-content">
+            <p>Nos clubs permettent aux élèves de développer leurs passions et compétences dans des domaines spécifiques tout en travaillant en équipe.</p>
+            <div class="activity-detail-link">
+              <span>En savoir plus</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Calendar Section -->
+  <section class="calendar-section">
+    <div class="section-container">
+      <div class="section-header" style="margin-bottom: 3rem;">
+        <span class="section-label">Calendrier Annuel</span>
+        <h2 class="section-title">Nos Événements tout au long de l'Année</h2>
+      </div>
+
+      <div class="calendar-grid">
+        <div class="calendar-item">
+          <div class="calendar-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </div>
+          <div>
+            <div class="calendar-month">Septembre</div>
+            <div class="calendar-event">Rentrée scolaire</div>
+          </div>
+        </div>
+
+        <div class="calendar-item">
+          <div class="calendar-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg>
+          </div>
+          <div>
+            <div class="calendar-month">Octobre</div>
+            <div class="calendar-event">Journée sportive</div>
+          </div>
+        </div>
+
+        <div class="calendar-item">
+          <div class="calendar-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+          </div>
+          <div>
+            <div class="calendar-month">Novembre</div>
+            <div class="calendar-event">Excursion culturelle</div>
+          </div>
+        </div>
+
+        <div class="calendar-item">
+          <div class="calendar-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"></path><path d="M8.5 8.5v.01"></path><path d="M16 15.5v.01"></path><path d="M12 12v.01"></path><path d="M11 17v.01"></path><path d="M7 14v.01"></path></svg>
+          </div>
+          <div>
+            <div class="calendar-month">Décembre</div>
+            <div class="calendar-event">Fête de Noël</div>
+          </div>
+        </div>
+
+        <div class="calendar-item">
+          <div class="calendar-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </div>
+          <div>
+            <div class="calendar-month">Janvier</div>
+            <div class="calendar-event">Jour de l'An haïtien</div>
+          </div>
+        </div>
+
+        <div class="calendar-item">
+          <div class="calendar-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+          </div>
+          <div>
+            <div class="calendar-month">Février</div>
+            <div class="calendar-event">Carnaval scolaire</div>
+          </div>
+        </div>
+
+        <div class="calendar-item">
+          <div class="calendar-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+          </div>
+          <div>
+            <div class="calendar-month">Mars</div>
+            <div class="calendar-event">Semaine de la francophonie</div>
+          </div>
+        </div>
+
+        <div class="calendar-item">
+          <div class="calendar-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5"></circle><circle cx="17.5" cy="10.5" r=".5"></circle><circle cx="8.5" cy="7.5" r=".5"></circle><circle cx="6.5" cy="12.5" r=".5"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.046a1.5 1.5 0 0 1 1.5-1.5h2.5c2.5 0 5-2.5 5-5 0-4.5-4.5-8-10-8Z"></path></svg>
+          </div>
+          <div>
+            <div class="calendar-month">Avril</div>
+            <div class="calendar-event">Exposition artistique</div>
+          </div>
+        </div>
+
+        <div class="calendar-item">
+          <div class="calendar-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </div>
+          <div>
+            <div class="calendar-month">Mai</div>
+            <div class="calendar-event">Fête des mères</div>
+          </div>
+        </div>
+
+        <div class="calendar-item">
+          <div class="calendar-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg>
+          </div>
+          <div>
+            <div class="calendar-month">Juin</div>
+            <div class="calendar-event">Remise des prix & Bal</div>
+          </div>
+        </div>
+
+        <div class="calendar-item">
+          <div class="calendar-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          </div>
+          <div>
+            <div class="calendar-month">Juillet</div>
+            <div class="calendar-event">Camp d'été</div>
+          </div>
+        </div>
+
+        <div class="calendar-item">
+          <div class="calendar-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </div>
+          <div>
+            <div class="calendar-month">Août</div>
+            <div class="calendar-event">Préparation rentrée</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="background: #f5f5f5;">
+    <div class="section-container" style="text-align: center;">
+      <h2 style="color: #002a5c; margin-bottom: 1rem;">Rejoignez l'Aventure ELAN</h2>
+      <p style="color: #666; margin-bottom: 2rem;">Découvrez toutes les opportunités qui attendent votre enfant à ELAN.</p>
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;">
+        <a href="programmes.html" class="btn-primary">
+          Voir les Programmes
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+        <a href="contact.html" class="btn-secondary">Nous Contacter</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div class="modal-overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <img src="" alt="" class="modal-image">
+        <button class="modal-close">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="modal-content">
+        <div class="modal-title">
+          <div class="modal-title-icon"></div>
+          <h3></h3>
+        </div>
+        <p class="modal-description"></p>
+        <div class="modal-details">
+          <h4>Ce que nous offrons :</h4>
+          <div class="modal-details-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="section-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="footer-logo-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+            </div>
+            <div>
+              <div class="footer-logo-text">ELAN</div>
+              <div class="footer-logo-subtext">École de Leadership et d'Avancement National</div>
+            </div>
+          </div>
+          <p>Nourrir les jeunes esprits et construire des avenirs brillants à travers l'apprentissage basé sur le jeu et des soins dévoués.</p>
+          <div class="footer-social">
+            <a href="#" title="Facebook"><span>F</span></a>
+            <a href="#" title="Twitter"><span>T</span></a>
+            <a href="#" title="Instagram"><span>I</span></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Liens Rapides</h4>
+          <ul>
+            <li><a href="index.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>Accueil</a></li>
+            <li><a href="programmes.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>Programmes</a></li>
+            <li><a href="activites.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>Activités</a></li>
+            <li><a href="contact.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Nos Activités</h4>
+          <ul>
+            <li><a href="activites.html#sports"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>Sports</a></li>
+            <li><a href="activites.html#voyages"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>Voyages</a></li>
+            <li><a href="activites.html#bal"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>Bal de Promo</a></li>
+            <li><a href="activites.html#arts"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>Arts & Culture</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <ul>
+            <li>123 Rue de l'Éducation, Port-au-Prince, Haïti</li>
+            <li>+509 1234-5678</li>
+            <li>info@elan.edu.ht</li>
+          </ul>
+          <a href="https://moodle.org" target="_blank" class="footer-moodle">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            Accès Moodle
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2024 ELAN School. Tous droits réservés.</p>
+        <p>Conçu avec soin pour les petits apprenants haïtiens</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
